@@ -2,6 +2,8 @@ import BlogListClient from "@/components/blog/BlogListClient";
 import { postService } from "@/lib/services/postService";
 import { Blog } from "@/types/post";
 
+export const dynamic = "force-dynamic";
+
 export default async function BlogsPage() {
   try {
     const dbPosts = await postService.getAllPosts({ status: "Published" });

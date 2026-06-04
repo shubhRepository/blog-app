@@ -4,6 +4,8 @@ import Link from "next/link";
 import { postService } from "@/lib/services/postService";
 import { Post } from "@/types/post";
 
+export const dynamic = "force-dynamic";
+
 export default async function AdminPostsPage() {
   try {
     const dbPosts = await postService.seedPostsIfEmpty();

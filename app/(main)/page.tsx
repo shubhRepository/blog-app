@@ -2,6 +2,8 @@ import Link from "next/link";
 import BlogCard from "@/components/blog/BlogCard";
 import { postService } from "@/lib/services/postService";
 
+export const dynamic = "force-dynamic";
+
 export default async function Home() {
   const dbPosts = await postService.getAllPosts({ status: "Published" });
 
